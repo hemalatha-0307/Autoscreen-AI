@@ -113,7 +113,7 @@ flowchart TB
 | File Name                  | Description                                      |
 |----------------------------|--------------------------------------------------|
 | `README.md`                | This file with full project documentation.       |
-| `Sasha Wagner results.csv` | Output CSV from Sasha Wagner's resume.           |
+| `Sasha wagner results.csv` | Output CSV from Sasha Wagner's resume.           |
 | `Hal feeney results.csv`   | Output CSV from Hal Feeney's resume.             |
 | `lambda_function.py`       | Lambda function handling Textract + Comprehend.  |
 | `Sasha Wagner.png`         | Sasha Wagner Resume.  |
